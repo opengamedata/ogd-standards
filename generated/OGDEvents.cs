@@ -95,6 +95,17 @@ namespace OGD {
                 /// <summary>The matchmaking process ends without forming a match.</summary>
                 public const int MatchmakingTimeout = 1604;
             }
+
+            static public class ErrorDiagnostic {
+                /// <summary>The application hits an unhandled error in its own execution, such as an uncaught exception.</summary>
+                public const int RuntimeError = 1700;
+                /// <summary>The application fails to load or fetch a required asset, scene, or remote resource.</summary>
+                public const int ResourceLoadFailed = 1701;
+                /// <summary>An internal consistency check, assertion, or data validation fails within the application.</summary>
+                public const int ValidationFailed = 1702;
+                /// <summary>The application reports a non-fatal fault it was able to continue past.</summary>
+                public const int RecoverableWarning = 1703;
+            }
         }
 
         static public class NarrativeCommunication {

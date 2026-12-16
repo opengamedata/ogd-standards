@@ -85,6 +85,16 @@ export const OGDEvents = Object.freeze({
             /** The matchmaking process ends without forming a match. */
             MatchmakingTimeout: 1604,
         }),
+        ErrorDiagnostic: Object.freeze({
+            /** The application hits an unhandled error in its own execution, such as an uncaught exception. */
+            RuntimeError: 1700,
+            /** The application fails to load or fetch a required asset, scene, or remote resource. */
+            ResourceLoadFailed: 1701,
+            /** An internal consistency check, assertion, or data validation fails within the application. */
+            ValidationFailed: 1702,
+            /** The application reports a non-fatal fault it was able to continue past. */
+            RecoverableWarning: 1703,
+        }),
     }),
     NarrativeCommunication: Object.freeze({
         Narration: Object.freeze({
