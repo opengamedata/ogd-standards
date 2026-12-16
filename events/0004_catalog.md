@@ -41,7 +41,7 @@ Some general commitments:
 
 | Numeric Range | Range Name                | Description                                                                                |
 | --------      | ------------------------- | ------------------------------------------------------------------------------------------ |
-| 1000          | Meta-Events               | Events that occur within the application, but are not a part of gameplay, e.g. navigating a main menu |
+| 1000          | Meta-Events               | Events that occur within the application, but are not a part of gameplay, e.g. navigating a main menu, or the application failing |
 | 2000          | Dialog                    | Events relating to dialog and other “spoken” portions of gameplay, including cutscenes and tutorials. |
 | 3000          | Segmentation              | Events that indicate the player’s location within the game’s progression, world regions, or other discrete “segments” of the game |
 | 4000          | Player Actions            | Direct player interactions with the game |
@@ -58,6 +58,7 @@ Application and session context outside gameplay
 * settings/setup/menu navigation
 * pause/unpause
 * focus loss / gain
+* application errors and diagnostics
 
 #### 2: Dialog
 

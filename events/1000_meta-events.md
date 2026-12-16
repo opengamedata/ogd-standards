@@ -12,7 +12,8 @@ Meta-Events describe the container around gameplay, not actions within the game 
 | 1400–1499  | Profile & Identity                | Player identity management |
 | 1500–1599  | Loading & Application Transitions | Application readiness and transitions |
 | 1600–1699  | Matchmaking                       | Player participation in matchmaking processes used to form gameplay sessions. |
-| 1700–1899  | Reserved                          | Reserved for future meta-event families |
+| 1700–1799  | Error & Diagnostic                | Faults in the application itself, reported as engineering telemetry |
+| 1800–1899  | Reserved                          | Reserved for future meta-event families |
 | 1900–1999  | Custom                            | Game-specific custom events |
 
 ### Application Lifecycle (1000–1099)
@@ -102,3 +103,20 @@ Matchmaking events capture how multiplayer sessions are formed but do not repres
 | 1602       | matchmaking match found | The system identifies a compatible match for the player. |
 | 1603       | matchmaking assignment  | The player is assigned to a gameplay session or pre-game lobby. |
 | 1604       | matchmaking timeout     | The matchmaking process ends without forming a match. |
+
+### Error & Diagnostic (1700–1799)
+
+**Intent**: Capture faults in the application itself — the game failing to do something it was asked to do.
+
+Error & Diagnostic events are engineering telemetry about the software, not records of player interaction. They are deliberately separate from in-game rule evaluation: a player placing an object in an invalid location is a Player Action (4102 "place object (invalid)"), and the game telling the player they were wrong is Narrative & Communication (2410 "start negative feedback"). An Error & Diagnostic event means the application malfunctioned or could not complete an operation, regardless of what the player did.
+
+These events inherit the governing rule in the same way as every other family: they record the concrete fault that occurred, not a judgment about its cause, severity, or consequences for the player.
+
+Detail about the fault — the message, the URL, the stack trace, the subsystem, the HTTP status — belongs in `event_data`, not in the code. The family is intentionally shallow: four codes distinguish *what kind of thing failed*, which is what cross-game analysis needs in order to separate a broken build from a broken network from a game that is working correctly. The rest of 1700–1799 is left open for later additions rather than filled speculatively.
+
+| Event Code | Event Name           | Description            |
+| ---------- | --------------       | ---------------------- |
+| 1700       | runtime error        | The application hits an unhandled error in its own execution, such as an uncaught exception. |
+| 1701       | resource load failed | The application fails to load or fetch a required asset, scene, or remote resource. |
+| 1702       | validation failed    | An internal consistency check, assertion, or data validation fails within the application. |
+| 1703       | recoverable warning  | The application reports a non-fatal fault it was able to continue past. |
