@@ -123,7 +123,7 @@ def _loadCategories() -> List[Dict[str, Any]]:
     :rtype: List[Dict[str, Any]]
     """
     categories : Dict[int, Dict[str, Any]] = {}
-    for path in sorted(EVENTS.glob("[0-9]000_*.md")):
+    for path in sorted(EVENTS.glob("[1-9]000_*.md")):
         category, families, ranges = _parseFile(path)
         assert category['start'] == int(path.name[:4]), f"{path.name}: the heading should start at {path.name[:4]}"
         category['families'], category['ranges'] = families, ranges

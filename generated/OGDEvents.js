@@ -69,9 +69,9 @@ export const OGDEvents = Object.freeze({
             /** Application-level loading completes. */
             LoadingComplete: 1501,
             /** A non-gameplay application transition begins. */
-            StartApplicationTransition: 1502,
+            StartAppTransition: 1502,
             /** A non-gameplay application transition completes. */
-            CompleteApplicationTransition: 1503,
+            CompleteAppTransition: 1503,
         }),
         Matchmaking: Object.freeze({
             /** The player enters a matchmaking process to be placed into a gameplay session. */
@@ -100,7 +100,7 @@ export const OGDEvents = Object.freeze({
             CompleteNarration: 2011,
             /** Narration display is cleared or no longer available. */
             ClearNarration: 2012,
-            /** Narration advances to the next unit (player or system driven). */
+            /** Narration advances to the next unit (may be player or system driven). */
             AdvanceNarration: 2013,
             /** Narration is skipped to the end (or past remaining content). */
             SkipNarration: 2014,
@@ -324,14 +324,12 @@ export const OGDEvents = Object.freeze({
             Collect: 4503,
             /** The player uses or consumes a resource. */
             UseResource: 4504,
-            /** The player loses a resource. */
-            LoseResource: 4505,
             /** The player discards a resource. */
-            DiscardResource: 4506,
+            DiscardResource: 4505,
             /** The player allocates a resource. */
-            AllocateResource: 4507,
+            AllocateResource: 4506,
             /** The player converts one resource into another. */
-            ConvertResource: 4508,
+            ConvertResource: 4507,
         }),
         Simulation: Object.freeze({
             /** The player assigns an entity or resource. */
@@ -454,14 +452,12 @@ export const OGDEvents = Object.freeze({
             Collect: 5503,
             /** Mirrors 4504: The player uses or consumes a resource. */
             UseResource: 5504,
-            /** Mirrors 4505: The player loses a resource. */
-            LoseResource: 5505,
-            /** Mirrors 4506: The player discards a resource. */
-            DiscardResource: 5506,
-            /** Mirrors 4507: The player allocates a resource. */
-            AllocateResource: 5507,
-            /** Mirrors 4508: The player converts one resource into another. */
-            ConvertResource: 5508,
+            /** Mirrors 4505: The player discards a resource. */
+            DiscardResource: 5505,
+            /** Mirrors 4506: The player allocates a resource. */
+            AllocateResource: 5506,
+            /** Mirrors 4507: The player converts one resource into another. */
+            ConvertResource: 5507,
         }),
         Simulation: Object.freeze({
             /** Mirrors 4600: The player assigns an entity or resource. */
@@ -584,14 +580,12 @@ export const OGDEvents = Object.freeze({
             Collect: 6503,
             /** Mirrors 4504: The player uses or consumes a resource. */
             UseResource: 6504,
-            /** Mirrors 4505: The player loses a resource. */
-            LoseResource: 6505,
-            /** Mirrors 4506: The player discards a resource. */
-            DiscardResource: 6506,
-            /** Mirrors 4507: The player allocates a resource. */
-            AllocateResource: 6507,
-            /** Mirrors 4508: The player converts one resource into another. */
-            ConvertResource: 6508,
+            /** Mirrors 4505: The player discards a resource. */
+            DiscardResource: 6505,
+            /** Mirrors 4506: The player allocates a resource. */
+            AllocateResource: 6506,
+            /** Mirrors 4507: The player converts one resource into another. */
+            ConvertResource: 6507,
         }),
         Simulation: Object.freeze({
             /** Mirrors 4600: The player assigns an entity or resource. */
