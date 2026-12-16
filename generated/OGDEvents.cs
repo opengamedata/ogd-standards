@@ -78,9 +78,9 @@ namespace OGD {
                 /// <summary>Application-level loading completes.</summary>
                 public const int LoadingComplete = 1501;
                 /// <summary>A non-gameplay application transition begins.</summary>
-                public const int StartApplicationTransition = 1502;
+                public const int StartAppTransition = 1502;
                 /// <summary>A non-gameplay application transition completes.</summary>
-                public const int CompleteApplicationTransition = 1503;
+                public const int CompleteAppTransition = 1503;
             }
 
             static public class Matchmaking {
@@ -112,7 +112,7 @@ namespace OGD {
                 public const int CompleteNarration = 2011;
                 /// <summary>Narration display is cleared or no longer available.</summary>
                 public const int ClearNarration = 2012;
-                /// <summary>Narration advances to the next unit (player or system driven).</summary>
+                /// <summary>Narration advances to the next unit (may be player or system driven).</summary>
                 public const int AdvanceNarration = 2013;
                 /// <summary>Narration is skipped to the end (or past remaining content).</summary>
                 public const int SkipNarration = 2014;
@@ -353,14 +353,12 @@ namespace OGD {
                 public const int Collect = 4503;
                 /// <summary>The player uses or consumes a resource.</summary>
                 public const int UseResource = 4504;
-                /// <summary>The player loses a resource.</summary>
-                public const int LoseResource = 4505;
                 /// <summary>The player discards a resource.</summary>
-                public const int DiscardResource = 4506;
+                public const int DiscardResource = 4505;
                 /// <summary>The player allocates a resource.</summary>
-                public const int AllocateResource = 4507;
+                public const int AllocateResource = 4506;
                 /// <summary>The player converts one resource into another.</summary>
-                public const int ConvertResource = 4508;
+                public const int ConvertResource = 4507;
             }
 
             static public class Simulation {
@@ -491,14 +489,12 @@ namespace OGD {
                 public const int Collect = 5503;
                 /// <summary>Mirrors 4504: The player uses or consumes a resource.</summary>
                 public const int UseResource = 5504;
-                /// <summary>Mirrors 4505: The player loses a resource.</summary>
-                public const int LoseResource = 5505;
-                /// <summary>Mirrors 4506: The player discards a resource.</summary>
-                public const int DiscardResource = 5506;
-                /// <summary>Mirrors 4507: The player allocates a resource.</summary>
-                public const int AllocateResource = 5507;
-                /// <summary>Mirrors 4508: The player converts one resource into another.</summary>
-                public const int ConvertResource = 5508;
+                /// <summary>Mirrors 4505: The player discards a resource.</summary>
+                public const int DiscardResource = 5505;
+                /// <summary>Mirrors 4506: The player allocates a resource.</summary>
+                public const int AllocateResource = 5506;
+                /// <summary>Mirrors 4507: The player converts one resource into another.</summary>
+                public const int ConvertResource = 5507;
             }
 
             static public class Simulation {
@@ -629,14 +625,12 @@ namespace OGD {
                 public const int Collect = 6503;
                 /// <summary>Mirrors 4504: The player uses or consumes a resource.</summary>
                 public const int UseResource = 6504;
-                /// <summary>Mirrors 4505: The player loses a resource.</summary>
-                public const int LoseResource = 6505;
-                /// <summary>Mirrors 4506: The player discards a resource.</summary>
-                public const int DiscardResource = 6506;
-                /// <summary>Mirrors 4507: The player allocates a resource.</summary>
-                public const int AllocateResource = 6507;
-                /// <summary>Mirrors 4508: The player converts one resource into another.</summary>
-                public const int ConvertResource = 6508;
+                /// <summary>Mirrors 4505: The player discards a resource.</summary>
+                public const int DiscardResource = 6505;
+                /// <summary>Mirrors 4506: The player allocates a resource.</summary>
+                public const int AllocateResource = 6506;
+                /// <summary>Mirrors 4507: The player converts one resource into another.</summary>
+                public const int ConvertResource = 6507;
             }
 
             static public class Simulation {
